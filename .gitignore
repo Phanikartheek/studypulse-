@@ -1,0 +1,25 @@
+# Dependency Directories
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Secrets and Keys (CRITICAL - NEVER REMOVE)
+.env
+server/.env
+client/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Vite and Production Output
+dist/
+client/dist/
+.env*.local
